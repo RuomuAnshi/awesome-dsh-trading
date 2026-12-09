@@ -26,7 +26,7 @@
 **[🪙 On-chain](onchain/README.md)** &nbsp;·&nbsp;
 **[🎯 Interviews](interview-prep/README.md)**
 
-<sub>DSH edition of <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">awesome-claude-trading</a> by @RitOnchain. Same course, same qtlib engine; Claude Code components replaced with DSH skills, the trading-tutor preset, and repository-local workflows.</sub>
+<sub>DSH edition of <a href="https://github.com/RitOnchain/awesome-claude-trading">awesome-claude-trading</a> by @RitOnchain. Same course, same qtlib engine; Claude Code components replaced with DSH skills, the trading-tutor preset, and repository-local workflows.</sub>
 
 </div>
 
