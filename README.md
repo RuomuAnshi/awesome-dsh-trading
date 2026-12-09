@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/RitOnchain/awesome-claude-trading">
+<a href="https://github.com/RuomuAnshi/awesome-dsh-trading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <img alt="Awesome DSH Trading: learn quant trading from zero, with DSH as your tutor, coder and risk manager" src="assets/banner-light.png" width="100%">
@@ -9,8 +9,8 @@
 
 <br/>
 
-[![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
-[![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RuomuAnshi/awesome-dsh-trading)
+[![Stars](https://img.shields.io/github/stars/RuomuAnshi/awesome-dsh-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RuomuAnshi/awesome-dsh-trading/stargazers)
 [![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.md)
 [![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
 [![Prompts](https://img.shields.io/badge/DSH_prompts-100-D97757?style=flat-square)](dsh/prompts.md)
@@ -26,7 +26,7 @@
 **[🪙 On-chain](onchain/README.md)** &nbsp;·&nbsp;
 **[🎯 Interviews](interview-prep/README.md)**
 
-<sub>DSH edition of <a href="https://github.com/RitOnchain/awesome-claude-trading">awesome-claude-trading</a> by @RitOnchain. Same course, same qtlib engine; Claude Code components replaced with DSH skills, the trading-tutor preset, and repository-local workflows.</sub>
+<sub>DSH edition of <a href="https://github.com/RuomuAnshi/awesome-dsh-trading">awesome-claude-trading</a> by @RitOnchain. Same course, same qtlib engine; Claude Code components replaced with DSH skills, the trading-tutor preset, and repository-local workflows.</sub>
 
 </div>
 
@@ -72,7 +72,7 @@ A free, open-source **course + toolkit** that takes you from “what is a Sharpe
 
 ```powershell
 # clone your fork, or copy this repo folder
-git clone <your-fork-url> awesome-dsh-trading
+git clone https://github.com/RuomuAnshi/awesome-dsh-trading awesome-dsh-trading
 cd awesome-dsh-trading
 python -m pip install -r code/requirements.txt
 python code/strategies/time_series_momentum.py --synthetic
