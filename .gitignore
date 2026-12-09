@@ -10,3 +10,5 @@ results/
 .ipynb_checkpoints/
 
 !assets/*.png
+# Scratch output from the backtest skill (specs, logs, equity curves)
+research/
