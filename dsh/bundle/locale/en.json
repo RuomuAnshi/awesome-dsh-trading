@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Awesome DSH trading",
+    "description": "Quant trading tutor preset for awesome-dsh-trading: teaches from the repo syllabus, runs honest backtests with qtlib, and keeps trading read-only by default.",
+    "detail": "docs/DETAIL.md"
+  }
+}

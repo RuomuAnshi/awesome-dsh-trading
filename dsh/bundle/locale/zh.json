@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Awesome DSH 交易导师",
+    "description": "awesome-dsh-trading 的量化交易导师预设：以仓库为大纲授课，用 qtlib 跑诚实回测，默认只读不实盘。",
+    "detail": "docs/DETAIL.md"
+  }
+}

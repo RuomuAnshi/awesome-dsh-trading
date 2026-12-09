@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  docs:
+    name: Docs and index consistency
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check links, tables, leftover Claude-edition text, index sync
+        run: python code/check_repo.py
+
+  backtests:
+    name: Run 13 backtests on synthetic data (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install the two packages the offline backtests need
+        run: python -m pip install "numpy>=1.24" "pandas>=2.0"
+      - name: Run every strategy script with --synthetic
+        shell: bash
+        run: |
+          set -uo pipefail
+          fail=0
+          for f in code/strategies/*.py; do
+            echo "::group::$f"
+            out=$(python "$f" --synthetic) || { echo "::error file=$f::--synthetic run failed"; fail=1; continue; }
+            echo "$out"
+            grep -q "last 30%" <<<"$out" || { echo "::error file=$f::no hold-out reported"; fail=1; }
+            echo "::endgroup::"
+          done
+          exit $fail
